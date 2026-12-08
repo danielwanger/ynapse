@@ -1,0 +1,109 @@
+.hub-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  margin-top: 24px;
+  text-align: left;
+}
+
+.hub-main {
+  flex: 3 1 320px;
+  min-width: 0;
+}
+
+.hub-aside {
+  flex: 1 1 180px;
+}
+
+.hub-aside h3,
+.hub-timeline-month {
+  font-size: 0.95rem;
+  margin: 0 0 10px;
+}
+
+.hub-aside ul,
+.hub-timeline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hub-aside li {
+  padding: 4px 0;
+}
+
+.hub-timeline section + section {
+  margin-top: 24px;
+}
+
+.hub-timeline-list {
+  border-left: 2px solid rgba(255, 255, 255, 0.15);
+  padding-left: 16px;
+}
+
+.hub-timeline-item + .hub-timeline-item {
+  margin-top: 14px;
+}
+
+.hub-timeline-title {
+  color: inherit;
+  text-decoration: none;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.hub-timeline-title:hover {
+  text-decoration: underline;
+}
+
+.hub-timeline-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-top: 2px;
+}
+
+.hub-more {
+  margin-top: 20px;
+}
+
+.hub-aside section + section {
+  margin-top: 24px;
+}
+
+.hub-chart {
+  margin-top: 24px;
+  text-align: left;
+}
+
+.hub-chart h3 {
+  font-size: 0.95rem;
+  margin: 0 0 10px;
+}
+
+.hub-chart-bars {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 6px;
+  align-items: end;
+  text-align: center;
+  font-size: 0.7rem;
+}
+
+.hub-chart-bar {
+  background: #d9824f;
+  border-radius: 3px;
+  margin: 3px 0;
+}
+
+.hub-direct-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  margin-top: 12px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
