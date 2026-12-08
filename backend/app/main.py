@@ -41,7 +41,7 @@ app.include_router(article_router)
 app.include_router(hub_router)
 app.include_router(trending_router)
 app.include_router(label_resources_router)
-app.include.router(label_overview_router)
+app.include_router(label_overview_router)
 
 
 @app.get("/health")
